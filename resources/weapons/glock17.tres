@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=3 format=3 uid="uid://d1048p78qw6pm"]
+
+[ext_resource type="Script" uid="uid://b5i52sb8hnsh0" path="res://scripts/weapons/WeaponData.gd" id="1_b8mu4"]
+[ext_resource type="AudioStream" uid="uid://dmki77dda0xf7" path="res://assets/audio/sfx/weapon/glock17/glock-pistol17-9mm-single-shot.wav" id="2_ecpqw"]
+
+[resource]
+script = ExtResource("1_b8mu4")
+name = "glock17"
+damage = 10
+fire_rate = 0.1
+ammo_capacity = 7
+shoot_sound = ExtResource("2_ecpqw")
+metadata/_custom_type_script = "uid://b5i52sb8hnsh0"

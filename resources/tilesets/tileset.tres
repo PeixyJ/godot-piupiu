@@ -1,0 +1,23 @@
+[gd_resource type="TileSet" load_steps=3 format=3 uid="uid://cpd11bcy34vrp"]
+
+[ext_resource type="Texture2D" uid="uid://7swlkbqgm4jf" path="res://assets/sprites/environment/Tilelist.png" id="1_ymr1o"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ymr1o"]
+texture = ExtResource("1_ymr1o")
+20:3/0 = 0
+20:3/0/custom_data_0 = 200.0
+20:20/0 = 0
+20:20/0/custom_data_0 = 300.0
+20:37/0 = 0
+20:37/0/custom_data_0 = 250.0
+20:54/0 = 0
+20:54/0/custom_data_0 = 100.0
+20:71/0 = 0
+20:71/0/custom_data_0 = 50.0
+
+[resource]
+physics_layer_0/collision_layer = 1
+navigation_layer_0/layers = 1
+custom_data_layer_0/name = "resistance"
+custom_data_layer_0/type = 3
+sources/1 = SubResource("TileSetAtlasSource_ymr1o")

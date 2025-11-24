@@ -1,0 +1,22 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Godot-specific ignores
+*.import
+*.md.import
+*.translation
+
+# Exported executables
+*.exe
+*.pck
+*.app
+*.dmg
+*.zip
+
+# System/tool-specific ignores
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~

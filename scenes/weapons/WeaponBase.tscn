@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://dxu4km15drvkd"]
+
+[ext_resource type="Script" uid="uid://7sfwxk0b8gaq" path="res://scripts/weapons/weapon_base.gd" id="1_3srm4"]
+
+[sub_resource type="AudioStreamWAV" id="AudioStreamWAV_3514x"]
+
+[node name="WeaponBase" type="Node2D"]
+script = ExtResource("1_3srm4")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = SubResource("AudioStreamWAV_3514x")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+
+[node name="Muzzle" type="Marker2D" parent="."]
